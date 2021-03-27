@@ -49,13 +49,13 @@ Communication is key with the team. Making sure that the team knows where you ar
 
 - Main chat will happen through our slack channel
   - Status checkins, if you did some work for the project let the team know what you did when you are done.
-- Program issues will be created using the Github issue board
+- Program issues will be created using the [Github issue board](https://github.com/clockwise-software/platinum/projects/2)
   - Make sure to let the team know if/when you are stuck with an issue
 - Python Style
-  - PEP 8 (loosely follow)
+  - [PEP 8](https://www.python.org/dev/peps/pep-0008/) (loosely follow)
 - Feature branching, one branch per issue
-  - When accepting merge requests, require a popular vote of two other members besides the requester
-  - Discuss any questions about merge conflicts or possible conflicts in the slack chat
+  - When accepting pull/merge requests, require a popular vote of two other members besides the requester
+  - Discuss any questions about merge conflicts or possible conflicts 
 
 
 ## Team Member Evaluation: 
