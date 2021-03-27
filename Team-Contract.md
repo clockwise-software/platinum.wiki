@@ -45,6 +45,25 @@ What are the primary roles and responsibilities of each team member?
 
 What operating rules does the team need?
 
+Communication is key with the team. Making sure that the team knows where you are at with the project will be essential.
+
+- Main chat will happen through our slack channel
+  - Status checkins, if you did some work for the project let the team know what you did when you are done.
+- Program issues will be created using the Github issue board
+  - Make sure to let the team know if/when you are stuck with an issue
+- Python Style
+  - PEP 8 (loosely follow)
+- Feature branching, one branch per issue
+  - When accepting merge requests, require a popular vote of two other members besides the requester
+  - Discuss any questions about merge conflicts or possible conflicts in the slack chat
+
+
 ## Team Member Evaluation: 
 
 What criteria will be used to evaluate each member’s performance?
+
+- Communication: How well did the team member communicate with other members of the team?
+- Participation: How well did the team member participate with other members of the team? Not measured in lines of code or total messages, but was the member actively engaged with the development process to the extent their skills allow them?
+- How much of a team player is this person?
+- How much did the team member learn during this experience?
+
